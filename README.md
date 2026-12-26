@@ -1,6 +1,8 @@
 # KanseiLink MCP Server
 
 [![npm version](https://img.shields.io/npm/v/%40kansei-link%2Fmcp-server)](https://www.npmjs.com/package/@kansei-link/mcp-server) [![npm downloads](https://img.shields.io/npm/dm/%40kansei-link%2Fmcp-server)](https://www.npmjs.com/package/@kansei-link/mcp-server) [![GitHub stars](https://img.shields.io/github/stars/kansei-link/kansei-mcp-server?style=social)](https://github.com/kansei-link/kansei-mcp-server)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kansei-link-kansei-mcp-server-b4e2c94e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kansei-link-kansei-mcp-server-b4e2c94e)
+
 
 > Reduce your AI agent's token waste with collective intelligence.
 
